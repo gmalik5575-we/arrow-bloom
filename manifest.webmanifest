@@ -1,0 +1,31 @@
+{
+ "name": "Arrow Bloom 3D",
+ "short_name": "Arrow Bloom",
+ "start_url": "./index.html",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "portrait",
+ "background_color": "#2b1673",
+ "theme_color": "#2b1673",
+ "description": "A colorful 3D arrow puzzle. Tap arrows to slide them off the board.",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
