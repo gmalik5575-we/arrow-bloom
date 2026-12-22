@@ -19,6 +19,11 @@ jobs:
         run: mkdir -p www && cp index.html manifest.webmanifest sw.js icon-192.png icon-512.png www/
       - run: npm install
       - run: npx cap add android
+      - name: Make app icons
+        run: |
+          mkdir -p assets
+          cp icon-only.png icon-foreground.png icon-background.png assets/
+          npx --yes @capacitor/assets@3 generate --android --iconBackgroundColor '#2b1673' --iconBackgroundColorDark '#2b1673'
       - run: npx cap sync android
       - name: Build debug APK
         run: cd android && chmod +x gradlew && ./gradlew assembleDebug
